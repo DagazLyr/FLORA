@@ -1,0 +1,25 @@
+flower-shop/
+├── .gitignore
+├── README.md
+├── LICENSE
+├── index.php
+├── register.php
+├── login.php
+├── logout.php
+├── cart.php
+├── orders.php
+├── config/
+│   ├── database.example.php
+│   └── database.php (НЕ добавляйте в Git - он в .gitignore)
+├── models/
+│   ├── User.php
+│   ├── Product.php
+│   └── Order.php
+├── css/
+│   └── style.css
+├── sql/
+│   └── database.sql
+└── images/
+    ├── red-roses.jpg
+    ├── white-roses.jpg
+    └── ...
